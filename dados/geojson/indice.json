@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:01:24-04:00",
+ "atualizado": "2026-12-17T06:01:27-04:00",
  "lotes": {
   "00.01-1": {
    "arquivo": "lotes/00.01-1.geojson",
@@ -9,7 +9,7 @@
     -54.808199,
     -22.20511
    ],
-   "total": 10296,
+   "total": 10297,
    "faixa": [
     "00.01.01",
     "00.01.28"
@@ -746,7 +746,7 @@
     -54.48053,
     -22.073956
    ],
-   "total": 7975
+   "total": 7978
   },
   "loteamentos.geojson": {
    "arquivo": "loteamentos.geojson",
