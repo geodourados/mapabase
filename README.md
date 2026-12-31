@@ -109,6 +109,8 @@ Os dados deste repositório são **dados públicos de caráter ostensivo**, inst
 
 > "Base Cartográfica do Município de Dourados/MS — Prefeitura Municipal de Dourados (Lei 4.390/2019, CC BY 4.0). Fonte: https://github.com/geodourados/mapabase/"
 
+O acesso é livre e gratuito, sem cadastro, pedido ou assinatura. **O uso no OpenStreetMap (ODbL 1.0) já está permitido** — veja a seção [Uso no OpenStreetMap](LICENSE.md#uso-no-openstreetmap).
+
 Consulte o arquivo [LICENSE.md](LICENSE.md) para detalhes completos.
 
 > **Dados de terceiros.** A licença acima vale para os dados da base cartográfica da Prefeitura. O pacote opcional
